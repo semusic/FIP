@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1733071479 source:c:\users\41suj\desktop\fip breakfast menu system\fip breakfast menu system\main.cpp
+	<iostream>
+	<iomanip>
+	<string>
+	<fstream>
+
